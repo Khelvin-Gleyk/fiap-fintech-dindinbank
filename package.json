@@ -1,0 +1,17 @@
+{
+  "name": "fintech-dindinbank",
+  "version": "1.0.0",
+  "description": "Tela de Início (dashboard) do projeto Fintech, criada com HTML, CSS e Tailwind CSS.",
+  "main": "index.js",
+  "scripts": {
+    "build": "npx @tailwindcss/cli -i ./src/input.css -o ./dist/css/styles.css --watch"
+  },
+  "keywords": [],
+  "author": "Khelvin Gleyk",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
